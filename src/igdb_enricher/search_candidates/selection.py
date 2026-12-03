@@ -78,7 +78,7 @@ def select_candidates(rates: list[RatingResult]) -> list[CandidateSelectionResul
             CandidateSelectionResult(candidate_id=c.igdb_game_id,
                                      match_status=MatchStatus.DISCARDED,
                                      score=c.score)
-            for c in + poor_matches
+            for c in poor_matches
         ]
         return [matched] + discarded
     else:
